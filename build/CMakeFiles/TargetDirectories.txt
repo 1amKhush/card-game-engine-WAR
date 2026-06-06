@@ -1,0 +1,3 @@
+C:/CODE_HUB/PROJECT/card-game-engine-WAR/build/CMakeFiles/war.dir
+C:/CODE_HUB/PROJECT/card-game-engine-WAR/build/CMakeFiles/edit_cache.dir
+C:/CODE_HUB/PROJECT/card-game-engine-WAR/build/CMakeFiles/rebuild_cache.dir

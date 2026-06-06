@@ -1,0 +1,7 @@
+# ninja log v7
+29	897	8023001841758320	CMakeFiles/war.dir/src/Player.cpp.obj	754c151871adee4b
+3	904	8023001841522842	CMakeFiles/war.dir/src/main.cpp.obj	d5d19209990d073c
+13	946	8023001841622913	CMakeFiles/war.dir/src/Card.cpp.obj	c5defac4b6a28870
+21	1410	8023001841702909	CMakeFiles/war.dir/src/Deck.cpp.obj	50510246cf3a2fa
+39	1453	8023001841884323	CMakeFiles/war.dir/src/Game.cpp.obj	d25289a1e1d7a922
+1453	1632	8023001855986100	war.exe	bbe9cdd5777a8a2a

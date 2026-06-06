@@ -1,7 +1,8 @@
-#include <iostream>
-#include "../include/card.hpp"
-#include "../include/player.hpp"
+#include "../include/game.hpp"
 
 int main() {
-    
+    Game game;
+    game.start();
+
+    return 0;
 }
